@@ -1,0 +1,106 @@
+{
+  "generated_at_utc": "2026-12-09T18:26:46Z",
+  "run_count": 3,
+  "limits": {
+    "wall_duration_seconds": 15.0,
+    "peak_rss_mib": 192.0,
+    "reference_abs_error": 1e-09
+  },
+  "worst_wall_seconds": 8.613112236002053,
+  "worst_internal_duration_seconds": 8.541755431004276,
+  "worst_peak_rss_mib": 80.60546875,
+  "worst_reference_error": 1.304512053934559e-14,
+  "criteria": {
+    "wall_duration_within_limit": true,
+    "internal_duration_within_limit": true,
+    "rss_within_limit": true,
+    "reference_error_within_limit": true,
+    "all_replays_passed": true
+  },
+  "overall_pass": true,
+  "runs_summary": [
+    {
+      "run_index": 1,
+      "subprocess_wall_seconds": 8.613112236002053,
+      "internal_duration_seconds": 8.541755431004276,
+      "peak_rss_mib": 80.60546875,
+      "passed": true,
+      "invariant_checks_passed": 52,
+      "invariant_checks_total": 52,
+      "reference_checks_total": 86,
+      "reference_in_range_checks": 33,
+      "max_abs_error_in_range": 1.304512053934559e-14,
+      "max_abs_error_before_long_replay": 1.304512053934559e-14,
+      "max_abs_error_after_long_replay": 7.216449660063518e-16,
+      "phase_times_seconds": {
+        "primary_ingest_and_checkpoints": 2.0524979490000987,
+        "idempotent_fingerprint_before": 0.11258308600372402,
+        "idempotent_replay_loop": 1.8040613159973873,
+        "idempotent_fingerprint_after": 0.11196518700307934,
+        "full_replay_idempotency": 2.0519081380043644,
+        "original_full_reference_audit": 1.2088264569974854,
+        "revisions_and_revised_reference_audit": 0.24598933000379475,
+        "reordered_ingest_and_order_compare": 2.35662637999485,
+        "review_workflow_script": 0.5417120530037209
+      },
+      "state_db": "/tmp/paper-evidence/replay-run-1.sqlite"
+    },
+    {
+      "run_index": 2,
+      "subprocess_wall_seconds": 8.565386784997827,
+      "internal_duration_seconds": 8.49255503799941,
+      "peak_rss_mib": 80.6015625,
+      "passed": true,
+      "invariant_checks_passed": 52,
+      "invariant_checks_total": 52,
+      "reference_checks_total": 86,
+      "reference_in_range_checks": 33,
+      "max_abs_error_in_range": 1.304512053934559e-14,
+      "max_abs_error_before_long_replay": 1.304512053934559e-14,
+      "max_abs_error_after_long_replay": 7.216449660063518e-16,
+      "phase_times_seconds": {
+        "primary_ingest_and_checkpoints": 2.0424320449965307,
+        "idempotent_fingerprint_before": 0.10853739899903303,
+        "idempotent_replay_loop": 1.8725744770054007,
+        "idempotent_fingerprint_after": 0.11439718499605078,
+        "full_replay_idempotency": 2.116813546002959,
+        "original_full_reference_audit": 1.188581021000573,
+        "revisions_and_revised_reference_audit": 0.2462682789991959,
+        "reordered_ingest_and_order_compare": 2.293302304999088,
+        "review_workflow_script": 0.5247610969963716
+      },
+      "state_db": "/tmp/paper-evidence/replay-run-2.sqlite"
+    },
+    {
+      "run_index": 3,
+      "subprocess_wall_seconds": 8.588128767994931,
+      "internal_duration_seconds": 8.51982816799864,
+      "peak_rss_mib": 80.60546875,
+      "passed": true,
+      "invariant_checks_passed": 52,
+      "invariant_checks_total": 52,
+      "reference_checks_total": 86,
+      "reference_in_range_checks": 33,
+      "max_abs_error_in_range": 1.304512053934559e-14,
+      "max_abs_error_before_long_replay": 1.304512053934559e-14,
+      "max_abs_error_after_long_replay": 7.216449660063518e-16,
+      "phase_times_seconds": {
+        "primary_ingest_and_checkpoints": 2.0443124570010696,
+        "idempotent_fingerprint_before": 0.11001687299722107,
+        "idempotent_replay_loop": 1.8573097780026728,
+        "idempotent_fingerprint_after": 0.11139315600303235,
+        "full_replay_idempotency": 2.101937799998268,
+        "original_full_reference_audit": 1.1955148760025622,
+        "revisions_and_revised_reference_audit": 0.2571262290002778,
+        "reordered_ingest_and_order_compare": 2.311267945995496,
+        "review_workflow_script": 0.5291728410011274
+      },
+      "state_db": "/tmp/paper-evidence/replay-run-3.sqlite"
+    }
+  ],
+  "run_reports": [
+    "/workspace/reports/replay-run-1.json",
+    "/workspace/reports/replay-run-2.json",
+    "/workspace/reports/replay-run-3.json"
+  ]
+}

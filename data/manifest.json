@@ -1,0 +1,307 @@
+{
+  "seed": 20261209,
+  "batch_count": 64,
+  "rows_per_batch": 3750,
+  "total_readings": 240000,
+  "invalid_rows": 512,
+  "legal_rows_before_revisions": 239488,
+  "input_key": [
+    "batch_id",
+    "obs_no"
+  ],
+  "threshold": 0.8,
+  "threshold_distance_requirement": "strictly greater than 5e-9",
+  "threshold_cases": [
+    {
+      "batch_id": "B001",
+      "stage_id": "cp-threshold-low-B001",
+      "expected_probability": "0.79999999",
+      "side": "below",
+      "distance_from_0.8": "1e-8",
+      "receipt_expected": false
+    },
+    {
+      "batch_id": "B002",
+      "stage_id": "cp-threshold-high-B002",
+      "expected_probability": "0.80000001",
+      "side": "above",
+      "distance_from_0.8": "1e-8",
+      "receipt_expected": true
+    },
+    {
+      "batch_id": "B010",
+      "stage_id": "cp-dup-B010-DUP001",
+      "expected_probability": "0.8",
+      "side": "equal",
+      "distance_from_0.8": "0",
+      "receipt_expected": true
+    }
+  ],
+  "scale_invariance": {
+    "ordinary_batch": "B003",
+    "tiny_unit_batch": "B004",
+    "common_multiplier": "1E-280"
+  },
+  "cancellation": {
+    "batch_id": "B007",
+    "same_direction_count": 1800,
+    "reverse_equal_strength_count": 1800,
+    "expected_final_probability": "0.5"
+  },
+  "duplicate_cross_batch_ids": [
+    {
+      "obs_no": "DUP-001",
+      "batches": [
+        "B010",
+        "B011"
+      ]
+    },
+    {
+      "obs_no": "DUP-002",
+      "batches": [
+        "B020",
+        "B021"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "stage_id": "cp-threshold-low-B001",
+      "batch_id": "B001",
+      "obs_no": 1,
+      "label": "低侧阈值参考 0.79999999",
+      "phase": "pre_long"
+    },
+    {
+      "stage_id": "cp-threshold-high-B002",
+      "batch_id": "B002",
+      "obs_no": 1,
+      "label": "高侧阈值参考 0.80000001",
+      "phase": "pre_long"
+    },
+    {
+      "stage_id": "cp-scale-B003-first",
+      "batch_id": "B003",
+      "obs_no": 1,
+      "label": "普通单位尺度序列首笔",
+      "phase": "pre_long"
+    },
+    {
+      "stage_id": "cp-scale-B004-first",
+      "batch_id": "B004",
+      "obs_no": 1,
+      "label": "1e-280单位尺度序列首笔",
+      "phase": "pre_long"
+    },
+    {
+      "stage_id": "cp-mixed-B015-slot50",
+      "batch_id": "B015",
+      "obs_no": 50,
+      "label": "随机混合批次早期阶段（位于长抵消批次之后）",
+      "phase": "post_long"
+    },
+    {
+      "stage_id": "cp-cancel-forward-B007",
+      "batch_id": "B007",
+      "obs_no": 1800,
+      "label": "长串同向1800笔后",
+      "phase": "long_run_mid"
+    },
+    {
+      "stage_id": "cp-cancel-reverse-B007",
+      "batch_id": "B007",
+      "obs_no": 3600,
+      "label": "反向等强1800笔抵消后",
+      "phase": "long_run_after"
+    },
+    {
+      "stage_id": "cp-dup-B010-DUP001",
+      "batch_id": "B010",
+      "obs_no": "DUP-001",
+      "label": "跨批重复号 DUP-001 在 B010",
+      "phase": "post_long"
+    },
+    {
+      "stage_id": "cp-dup-B011-DUP001",
+      "batch_id": "B011",
+      "obs_no": "DUP-001",
+      "label": "跨批重复号 DUP-001 在 B011",
+      "phase": "post_long"
+    },
+    {
+      "stage_id": "cp-strong-damp-B008-slot100",
+      "batch_id": "B008",
+      "obs_no": 100,
+      "label": "强受潮证据早期",
+      "phase": "post_long"
+    }
+  ],
+  "revisions_file": "revisions.jsonl",
+  "revision_count": 12,
+  "review_scenario": {
+    "desk_a": {
+      "desk_id": "DESK-A",
+      "scope_batches": [
+        "B001",
+        "B002",
+        "B003",
+        "B004",
+        "B005",
+        "B006",
+        "B007",
+        "B008",
+        "B009",
+        "B010",
+        "B011",
+        "B012",
+        "B013",
+        "B014",
+        "B015",
+        "B016",
+        "B017",
+        "B018",
+        "B019",
+        "B020",
+        "B021",
+        "B022",
+        "B023",
+        "B024",
+        "B025",
+        "B026",
+        "B027",
+        "B028",
+        "B029",
+        "B030",
+        "B031",
+        "B032"
+      ],
+      "round_1": {
+        "round_id": "R-A-1",
+        "capacity": 3
+      },
+      "round_2": {
+        "round_id": "R-A-2",
+        "capacity": 1
+      }
+    },
+    "desk_b": {
+      "desk_id": "DESK-B",
+      "scope_batches": [
+        "B033",
+        "B034",
+        "B035",
+        "B036",
+        "B037",
+        "B038",
+        "B039",
+        "B040",
+        "B041",
+        "B042",
+        "B043",
+        "B044",
+        "B045",
+        "B046",
+        "B047",
+        "B048",
+        "B049",
+        "B050",
+        "B051",
+        "B052",
+        "B053",
+        "B054",
+        "B055",
+        "B056",
+        "B057",
+        "B058",
+        "B059",
+        "B060",
+        "B061",
+        "B062",
+        "B063",
+        "B064"
+      ],
+      "round_1": {
+        "round_id": "R-B-1",
+        "capacity": 10
+      }
+    },
+    "script": [
+      {
+        "action": "accept",
+        "batch_id": "B002",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-1"
+      },
+      {
+        "action": "accept",
+        "batch_id": "B008",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-1"
+      },
+      {
+        "action": "accept",
+        "batch_id": "B010",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-1"
+      },
+      {
+        "action": "accept_expect_waiting",
+        "batch_id": "B012",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-1",
+        "reason": "quota_full"
+      },
+      {
+        "action": "accept_expect_waiting",
+        "batch_id": "B014",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-1",
+        "reason": "quota_full"
+      },
+      {
+        "action": "accept_expect_waiting",
+        "batch_id": "B040",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-1",
+        "reason": "out_of_scope"
+      },
+      {
+        "action": "accept",
+        "batch_id": "B040",
+        "desk_id": "DESK-B",
+        "round_id": "R-B-1"
+      },
+      {
+        "action": "open_round",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-2",
+        "capacity": 1
+      },
+      {
+        "action": "accept",
+        "batch_id": "B012",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-2"
+      },
+      {
+        "action": "replay_acceptance",
+        "batch_id": "B012",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-2"
+      },
+      {
+        "action": "accept_expect_waiting",
+        "batch_id": "B014",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-2",
+        "reason": "quota_full"
+      },
+      {
+        "action": "accept_expect_below",
+        "batch_id": "B001",
+        "desk_id": "DESK-A",
+        "round_id": "R-A-1"
+      }
+    ]
+  }
+}

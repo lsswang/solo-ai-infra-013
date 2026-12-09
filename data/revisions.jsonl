@@ -1,0 +1,12 @@
+{"revision_id":"REV-0001","batch_id":"B015","obs_no":100,"normal_support":"2","damp_support":"1","reason":"replace_random_with_known_normal_evidence"}
+{"revision_id":"REV-0002","batch_id":"B016","obs_no":200,"normal_support":"1","damp_support":"2","reason":"replace_random_with_known_damp_evidence"}
+{"revision_id":"REV-0003","batch_id":"B017","obs_no":300,"normal_support":"3","damp_support":"1","reason":"revision_old_contribution_must_disappear"}
+{"revision_id":"REV-0004","batch_id":"B018","obs_no":400,"normal_support":"1","damp_support":"3","reason":"revision_old_contribution_must_disappear"}
+{"revision_id":"REV-0005","batch_id":"B019","obs_no":500,"normal_support":"1.25","damp_support":"1","reason":"decimal_revision"}
+{"revision_id":"REV-0006","batch_id":"B022","obs_no":600,"normal_support":"1","damp_support":"1.25","reason":"decimal_revision"}
+{"revision_id":"REV-0007","batch_id":"B023","obs_no":700,"normal_support":"5","damp_support":"4","reason":"ratio_revision"}
+{"revision_id":"REV-0008","batch_id":"B024","obs_no":800,"normal_support":"4","damp_support":"5","reason":"ratio_revision"}
+{"revision_id":"REV-0009","batch_id":"B030","obs_no":900,"normal_support":"10","damp_support":"9","reason":"ratio_revision"}
+{"revision_id":"REV-0010","batch_id":"B040","obs_no":1000,"normal_support":"9","damp_support":"10","reason":"small_post_review_scope_batch_revision"}
+{"revision_id":"REV-DUP1-B011","batch_id":"B011","obs_no":"DUP-001","normal_support":"1","damp_support":"1","reason":"revise_cross_batch_duplicate_to_balanced"}
+{"revision_id":"REV-DUP2-B021","batch_id":"B021","obs_no":"DUP-002","normal_support":"1","damp_support":"1","reason":"revise_cross_batch_duplicate_to_balanced"}
